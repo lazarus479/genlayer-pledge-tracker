@@ -1,0 +1,11 @@
+{
+  "network": "studionet",
+  "contractAddress": "0x5803C015bfE83A74DB6a7f593DfcEdd91d2aBDE2",
+  "deployTx": "0xee91170501094908020535d8bec3a696694fa8891e4c05c9f330206b859bb16d",
+  "deployedAt": "2026-12-13T00:34:13.965Z",
+  "demo": {
+    "pledgeId": 0,
+    "createTx": "0xb81c0796e926d3564d56567ded023ef847e3b6bac28cec8187dfc1ae2d4d7664",
+    "resolveTx": "0xcb21dfe2b34d12554dc30e524e6c569c5b33f63cd5d7caa4a4cbea06e1845cfd"
+  }
+}
